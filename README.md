@@ -35,7 +35,7 @@ Whether you are away from your workstation, commuting, or simply monitoring long
 
 ---
 
-## ✨ Features
+## Features
 
 - **🚀 Two-Way Conversational Control**:
   - Send prompts directly into active Antigravity conversations.
@@ -58,7 +58,7 @@ Whether you are away from your workstation, commuting, or simply monitoring long
 
 ---
 
-## 🚀 Step-by-Step Setup & Management Guide
+## Step-by-Step Setup & Management Guide
 
 > [!TIP]
 > **Prefer a visual interactive experience?**  
@@ -160,7 +160,7 @@ Archie file Send&Receive/
 
 ---
 
-## 🤖 Telegram Commands Reference
+## Telegram Commands Reference
 
 | Command | Description |
 | :--- | :--- |
@@ -178,7 +178,7 @@ Archie file Send&Receive/
 
 ---
 
-## 🏗️ Architecture & How It Works
+## Architecture & How It Works
 
 ```
 ┌─────────────────┐       Telegram Bot API       ┌───────────────────────────┐
@@ -212,6 +212,6 @@ Archie file Send&Receive/
 
 ---
 
-## 📄 License
+## License
 
 This project is open-sourced under the [MIT License](LICENSE).
